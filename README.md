@@ -21,9 +21,12 @@ The system a health clinic runs on every day: patient portal, records, texting, 
 |---|---|
 | ☁️ **Cloud** | AWS: EC2, S3, SES + SNS for email and SMS, all covered by a signed AWS BAA (HIPAA business associate agreement) |
 | 🗄️ **Data** | Self-hosted Postgres (Supabase OSS) in Docker behind a TLS reverse proxy. Row-level security on patient tables. Every change goes through a versioned migration |
-| 🧠 **AI** | Claude through **AWS Bedrock** under the BAA. Patient details are stripped before a prompt is sent, and **no AI in paths that must be exact** (money, doses, records) |
+| 🧠 **AI** | Claude through **AWS Bedrock** under the BAA, able to run across several AWS regions so one region's outage doesn't stop the clinic. Patient details are stripped before a prompt is sent, and **no AI in paths that must be exact** (money, doses, records) |
+| 🎙️ **AI scribe** | Turns telehealth visit recordings into draft visit notes for the provider. It only runs on BAA-covered video accounts and behind a per-clinic on/off switch |
+| 🔒 **Encryption** | TLS in transit. AES-256 at rest on the disks and on versioned S3 storage |
 | 🔑 **Access** | Least-privilege IAM: the server uses an instance role with no keys on disk, and backups can write but never read. MFA on the cloud account |
 | 🧾 **Audit** | CloudTrail on the AWS account, plus an audit trail inside the app for who changed what, and when |
+| 🤝 **Vendors** | Every vendor that touches patient data has signed a BAA, or it doesn't get the data. One popular email provider was turned down for exactly that reason |
 | 💾 **Backups** | Nightly database dumps to S3. A backup only counted once a full restore test passed |
 
 <sub>89 routes · 233 database migrations · 47 edge functions · in production since July 2026</sub>
@@ -44,11 +47,23 @@ The system a health clinic runs on every day: patient portal, records, texting, 
 6. **Never debug in production.** Test locally, batch the changes, deploy once, then verify on the real server.
 7. **A backup you haven't restored isn't a backup.**
 
+### 🛡️ What I check in a security review
+
+| Area | The question |
+|---|---|
+| 🗄️ **Database roles** | Can the public (anonymous) role do more than read what it should? Lock down the default grants table by table |
+| 🪝 **Webhooks** | Is every incoming webhook's signature checked, or can anyone post fake events? |
+| 💳 **Payments** | Can two requests at the same moment charge a card twice? Make charges idempotent |
+| 🔑 **Secrets** | Do API keys ever reach the browser? They belong server-side, behind a function |
+| 🔁 **Sensitive actions** | Does changing billing or exporting records ask the user to sign in again? |
+| 🤝 **Vendors** | Does every service that sees sensitive data have a signed agreement covering it? |
+| ✉️ **Email & DNS** | Are SPF, DKIM and DMARC set up, and is every service allowed to send as your domain one you know about? |
+
 ### 📚 What I teach
 
 How to build with AI **the right way**, not just how to prompt it:
 
-| | |
+| Topic | What you learn |
 |---|---|
 | 🤖 **AI & Claude Code** | Building real software with AI, from first terminal to production |
 | ⚖️ **When *not* to use AI** | Picking code, automation or AI for each job, by cost, risk and accuracy |
@@ -62,10 +77,13 @@ Start here: **[Claude From Zero](https://rexframes.net/resources/claude-from-zer
 
 ### 🧰 Stack
 
-**Cloud & infra:** `AWS EC2` · `S3` · `SES` · `SNS` · `Bedrock` · `IAM` · `CloudTrail` · `Docker` · `Coolify` · `Traefik` · `nginx` · `Linux` · `Vercel` · `Netlify` · `GitHub Actions`
-**Data:** `PostgreSQL` · `Supabase` · `Row-level security`
-**App:** `TypeScript` · `React` · `Next.js` · `Vite` · `Deno` · `Python` · `Swift` · `three.js`
-**AI:** `Claude` · `Claude Code` · `AWS Bedrock` · `MCP servers` · `scheduled agents`
+| | |
+|---|---|
+| ☁️ **Cloud & infra** | `AWS EC2` · `S3` · `SES` · `SNS` · `Bedrock` · `IAM` · `CloudTrail` · `Docker` · `Coolify` · `Traefik` · `nginx` · `Linux` · `Vercel` · `Netlify` · `GitHub Actions` |
+| 🗄️ **Data** | `PostgreSQL` · `Supabase` · `Row-level security` · `migrations` |
+| 🧩 **App** | `TypeScript` · `React` · `Next.js` · `Vite` · `Deno` · `Python` · `Swift` · `three.js` |
+| 🧠 **AI** | `Claude` · `Claude Code` · `AWS Bedrock` · `MCP servers` · `scheduled agents` |
+| 🔐 **Security** | `HIPAA` · `BAAs` · `least-privilege IAM` · `audit trails` · `SPF / DKIM / DMARC` |
 
 ### 🐍 Every green square is a day I shipped
 
