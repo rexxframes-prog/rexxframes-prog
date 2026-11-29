@@ -1,31 +1,71 @@
-<img src="assets/header.svg" alt="Alejandro Rey. I build AI systems that run real businesses, and teach people to build them with Claude Code." width="100%">
+<img src="assets/header.svg" alt="Alejandro Rey. I build secure AI systems for real businesses, and teach people to build them the right way." width="100%">
 
-I run **[Rex Frames](https://rexframes.net)**. Most of what I build runs inside real businesses every day, so most of it is private. Everything here is built with [Claude Code](https://claude.com/claude-code).
+I run **[Rex Frames](https://rexframes.net)**. I design, secure and ship AI systems that businesses run every day: on AWS, with real data, under real rules. Most of that work is private, so this page shows how I build it.
 
-### 🛰️ Featured: [Home Radar](https://github.com/rexxframes-prog/home-radar)
+<p>
+<img src="https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white" alt="AWS">
+<img src="https://img.shields.io/badge/HIPAA-workloads-3ecf8e?style=flat" alt="HIPAA workloads">
+<img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=anthropic&logoColor=white" alt="Claude">
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL">
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript">
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black" alt="Linux">
+</p>
 
-**Motion detection with the WiFi you already have.** It reads the signal between your router and a Mac and turns it into a motion sensor, an alarm that arms itself when everyone leaves, and a live 3D map of the house. No cameras, no extra hardware, no cloud.
+### 🔐 Flagship (private): a clinic operating system on AWS
+
+The system a health clinic runs on every day: patient portal, records, texting, billing sync, reports and AI workers. It handles **real patient data**, so it is built to HIPAA rules from the ground up.
+
+| Layer | How it's built |
+|---|---|
+| ☁️ **Cloud** | AWS: EC2, S3, SES + SNS for email and SMS, all covered by a signed AWS BAA (HIPAA business associate agreement) |
+| 🗄️ **Data** | Self-hosted Postgres (Supabase OSS) in Docker behind a TLS reverse proxy. Row-level security on patient tables. Every change goes through a versioned migration |
+| 🧠 **AI** | Claude through **AWS Bedrock** under the BAA. Patient details are stripped before a prompt is sent, and **no AI in paths that must be exact** (money, doses, records) |
+| 🔑 **Access** | Least-privilege IAM: the server uses an instance role with no keys on disk, and backups can write but never read. MFA on the cloud account |
+| 🧾 **Audit** | CloudTrail on the AWS account, plus an audit trail inside the app for who changed what, and when |
+| 💾 **Backups** | Nightly database dumps to S3. A backup only counted once a full restore test passed |
+
+<sub>89 routes · 233 database migrations · 47 edge functions · in production since July 2026</sub>
+
+### 🛰️ Open source: [Home Radar](https://github.com/rexxframes-prog/home-radar)
+
+**Motion detection with the WiFi you already have.** It reads the signal between your router and a Mac and turns it into a motion sensor, an alarm that arms itself when everyone leaves, and a live 3D map of the house. No cameras, no cloud. Built on WiFi signal strength, Bluetooth LE scanning and ARP presence detection.
 
 <a href="https://github.com/rexxframes-prog/home-radar"><img src="assets/home-radar.gif" alt="Home Radar: live 3D map of a home with WiFi motion and Bluetooth devices" width="100%"></a>
 
-Try it in 30 seconds: `DEMO=1 python3 server.py` → [repo](https://github.com/rexxframes-prog/home-radar)
+### 🧭 How I build: the rules I don't break
 
-### 🏗️ What I build (mostly private, for clients)
+1. **Code first, AI second.** If a rule can be written as code, it's code. It's cheaper, testable and right every time. AI is for the parts that need judgment.
+2. **Sensitive data never touches git.** GitHub signs no BAA, private repo or not. Ignore rules get checked after every folder move.
+3. **Limit how far one mistake can spread.** Every client gets its own projects, secrets and data. One leak or bad deploy can't reach the next client.
+4. **Least privilege, always.** Roles instead of keys, and write-only where reading isn't needed.
+5. **Agents recommend, humans approve.** AI agents that touch money or live data stop for a human, with hard caps on what they can change.
+6. **Never debug in production.** Test locally, batch the changes, deploy once, then verify on the real server.
+7. **A backup you haven't restored isn't a backup.**
 
-| Area | What it is |
+### 📚 What I teach
+
+How to build with AI **the right way**, not just how to prompt it:
+
+| | |
 |---|---|
-| 🏥 **Clinic operating system** | Patient portal, texting, billing sync, reports and AI workers, used every day by a health clinic's staff. Built with HIPAA in mind. |
-| 🤖 **AI agents in production** | Bots, nightly jobs and data pipelines that do real work while the team sleeps |
-| 🛒 **Sites and stores** | Brand sites and storefronts, from design to launch |
-| 🎬 **Video made with code** | Animation and editing pipelines for faceless YouTube channels |
+| 🤖 **AI & Claude Code** | Building real software with AI, from first terminal to production |
+| ⚖️ **When *not* to use AI** | Picking code, automation or AI for each job, by cost, risk and accuracy |
+| 🔐 **Security & HIPAA** | Secrets, least privilege, audit trails, handling sensitive data |
+| ☁️ **AWS** | Hosting, storage, email, IAM and Bedrock, without leaving the doors open |
+| 🗂️ **GitHub & folder structure** | Version control, branches, pull requests, and projects you can still navigate a year later |
+| 🕹️ **AI agents** | Scheduled agents, tools and MCP servers, and the guardrails that keep them safe |
+| 🔌 **APIs & networks** | REST, webhooks, DNS, email authentication (SPF, DKIM, DMARC), and how data actually moves |
 
-### 📚 Teaching
-
-**[Claude From Zero](https://rexframes.net/resources/claude-from-zero)** is a free path from "I've never opened a terminal" to shipping real things with Claude Code.
+Start here: **[Claude From Zero](https://rexframes.net/resources/claude-from-zero)**, a free path from "I've never opened a terminal" to shipping real things.
 
 ### 🧰 Stack
 
-`TypeScript` · `Next.js` · `React` · `Supabase / Postgres` · `Python` · `Swift` · `three.js` · `Vercel` · `Netlify` · `Claude Code`
+**Cloud & infra:** `AWS EC2` · `S3` · `SES` · `SNS` · `Bedrock` · `IAM` · `CloudTrail` · `Docker` · `Coolify` · `Traefik` · `nginx` · `Linux` · `Vercel` · `Netlify` · `GitHub Actions`
+**Data:** `PostgreSQL` · `Supabase` · `Row-level security`
+**App:** `TypeScript` · `React` · `Next.js` · `Vite` · `Deno` · `Python` · `Swift` · `three.js`
+**AI:** `Claude` · `Claude Code` · `AWS Bedrock` · `MCP servers` · `scheduled agents`
 
 ### 🐍 Every green square is a day I shipped
 
