@@ -77,7 +77,7 @@ Start here: **[Claude From Zero](https://rexframes.net/resources/claude-from-zer
 
 ### 🧰 Stack
 
-| | |
+| Area | Tools |
 |---|---|
 | ☁️ **Cloud & infra** | `AWS EC2` · `S3` · `SES` · `SNS` · `Bedrock` · `IAM` · `CloudTrail` · `Docker` · `Coolify` · `Traefik` · `nginx` · `Linux` · `Vercel` · `Netlify` · `GitHub Actions` |
 | 🗄️ **Data** | `PostgreSQL` · `Supabase` · `Row-level security` · `migrations` |
