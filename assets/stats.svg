@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="160" viewBox="0 0 1200 160" role="img" aria-label="5,018 contributions this year. 47 edge functions in production. HIPAA on AWS under a signed BAA. 0 AWS keys stored on the server.">
+  <defs>
+    <linearGradient id="eG" x1="0" x2="1"><stop offset="0" stop-color="#3ecf8e" stop-opacity="0"/><stop offset=".5" stop-color="#3ecf8e"/><stop offset="1" stop-color="#3ecf8e" stop-opacity="0"/></linearGradient>
+    <linearGradient id="eB" x1="0" x2="1"><stop offset="0" stop-color="#4da3ff" stop-opacity="0"/><stop offset=".5" stop-color="#4da3ff"/><stop offset="1" stop-color="#4da3ff" stop-opacity="0"/></linearGradient>
+    <linearGradient id="eV" x1="0" x2="1"><stop offset="0" stop-color="#a78bfa" stop-opacity="0"/><stop offset=".5" stop-color="#a78bfa"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></linearGradient>
+    <linearGradient id="eA" x1="0" x2="1"><stop offset="0" stop-color="#fbbf24" stop-opacity="0"/><stop offset=".5" stop-color="#fbbf24"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></linearGradient>
+    <radialGradient id="gG" cx="1" cy="0" r="1"><stop offset="0" stop-color="#3ecf8e" stop-opacity=".18"/><stop offset="1" stop-color="#3ecf8e" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gB" cx="1" cy="0" r="1"><stop offset="0" stop-color="#4da3ff" stop-opacity=".18"/><stop offset="1" stop-color="#4da3ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gV" cx="1" cy="0" r="1"><stop offset="0" stop-color="#a78bfa" stop-opacity=".18"/><stop offset="1" stop-color="#a78bfa" stop-opacity="0"/></radialGradient>
+    <radialGradient id="gA" cx="1" cy="0" r="1"><stop offset="0" stop-color="#fbbf24" stop-opacity=".16"/><stop offset="1" stop-color="#fbbf24" stop-opacity="0"/></radialGradient>
+  </defs>
+  <g font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif">
+    <!-- card 1 -->
+    <g transform="translate(1 6)">
+      <rect width="286" height="148" rx="16" fill="#0b0f15" stroke="#1e2733"/><rect width="286" height="148" rx="16" fill="url(#gG)"/>
+      <rect width="286" height="148" rx="16" fill="none" stroke="url(#eG)" stroke-width="1.5" pathLength="1000" stroke-dasharray="120 880"><animate attributeName="stroke-dashoffset" values="0;-1000" dur="6s" repeatCount="indefinite"/></rect>
+      <polyline points="196,46 212,40 226,44 240,30 254,34 268,20" fill="none" stroke="#3ecf8e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" opacity=".8"/>
+      <text x="24" y="88" fill="#e8ecf1" font-size="44" font-weight="800" letter-spacing="-1">5,018</text>
+      <text x="24" y="120" fill="#8b95a3" font-size="15">contributions this year</text>
+    </g>
+    <!-- card 2 -->
+    <g transform="translate(305 6)">
+      <rect width="286" height="148" rx="16" fill="#0b0f15" stroke="#1e2733"/><rect width="286" height="148" rx="16" fill="url(#gB)"/>
+      <rect width="286" height="148" rx="16" fill="none" stroke="url(#eB)" stroke-width="1.5" pathLength="1000" stroke-dasharray="120 880"><animate attributeName="stroke-dashoffset" values="-250;-1250" dur="6s" repeatCount="indefinite"/></rect>
+      <g fill="#4da3ff" opacity=".85"><rect x="228" y="22" width="10" height="10" rx="2"/><rect x="242" y="22" width="10" height="10" rx="2" opacity=".6"/><rect x="256" y="22" width="10" height="10" rx="2" opacity=".35"/><rect x="228" y="36" width="10" height="10" rx="2" opacity=".6"/><rect x="242" y="36" width="10" height="10" rx="2"/><rect x="256" y="36" width="10" height="10" rx="2" opacity=".6"/></g>
+      <text x="24" y="88" fill="#e8ecf1" font-size="44" font-weight="800" letter-spacing="-1">47</text>
+      <text x="24" y="120" fill="#8b95a3" font-size="15">edge functions in production</text>
+    </g>
+    <!-- card 3 -->
+    <g transform="translate(609 6)">
+      <rect width="286" height="148" rx="16" fill="#0b0f15" stroke="#1e2733"/><rect width="286" height="148" rx="16" fill="url(#gV)"/>
+      <rect width="286" height="148" rx="16" fill="none" stroke="url(#eV)" stroke-width="1.5" pathLength="1000" stroke-dasharray="120 880"><animate attributeName="stroke-dashoffset" values="-500;-1500" dur="6s" repeatCount="indefinite"/></rect>
+      <path d="M248 20 l16 6 v10 c0 10 -7 16 -16 19 c-9 -3 -16 -9 -16 -19 v-10 z" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linejoin="round"/><path d="M242 36 l4 4 l8 -8" fill="none" stroke="#a78bfa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="24" y="88" fill="#e8ecf1" font-size="44" font-weight="800" letter-spacing="-1">HIPAA</text>
+      <text x="24" y="120" fill="#8b95a3" font-size="15">on AWS, under a signed BAA</text>
+    </g>
+    <!-- card 4 -->
+    <g transform="translate(913 6)">
+      <rect width="286" height="148" rx="16" fill="#0b0f15" stroke="#1e2733"/><rect width="286" height="148" rx="16" fill="url(#gA)"/>
+      <rect width="286" height="148" rx="16" fill="none" stroke="url(#eA)" stroke-width="1.5" pathLength="1000" stroke-dasharray="120 880"><animate attributeName="stroke-dashoffset" values="-750;-1750" dur="6s" repeatCount="indefinite"/></rect>
+      <g fill="none" stroke="#fbbf24" stroke-width="2" stroke-linecap="round"><circle cx="242" cy="34" r="8"/><path d="M248 40 l14 14 M256 48 l4 -4 M260 52 l4 -4"/><path d="M232 22 L270 58" opacity=".9"/></g>
+      <text x="24" y="88" fill="#e8ecf1" font-size="44" font-weight="800" letter-spacing="-1">0</text>
+      <text x="24" y="120" fill="#8b95a3" font-size="15">AWS keys stored on the server</text>
+    </g>
+  </g>
+</svg>

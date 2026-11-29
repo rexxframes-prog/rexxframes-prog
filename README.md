@@ -1,5 +1,7 @@
 <img src="assets/header.svg" alt="Alejandro Rey. I build secure AI systems for real businesses, and teach people to build them the right way." width="100%">
 
+<img src="assets/stats.svg" alt="5,018 contributions this year. 47 edge functions in production. HIPAA on AWS under a signed BAA. 0 AWS keys stored on the server." width="100%">
+
 I run **[Rex Frames](https://rexframes.net)**. I design, secure and ship AI systems that businesses run every day: on AWS, with real data, under real rules. Most of that work is private, so this page shows how I build it.
 
 <p>
@@ -35,7 +37,7 @@ The system a health clinic runs on every day: patient portal, records, texting, 
 
 **Motion detection with the WiFi you already have.** It reads the signal between your router and a Mac and turns it into a motion sensor, an alarm that arms itself when everyone leaves, and a live 3D map of the house. No cameras, no cloud. Built on WiFi signal strength, Bluetooth LE scanning and ARP presence detection.
 
-<a href="https://github.com/rexxframes-prog/home-radar"><img src="assets/home-radar.gif" alt="Home Radar: live 3D map of a home with WiFi motion and Bluetooth devices" width="100%"></a>
+<a href="https://github.com/rexxframes-prog/home-radar"><img src="assets/home-radar.webp" alt="Home Radar: a holographic 3D map of a home with WiFi signal flowing from router to Mac" width="100%"></a>
 
 ### 🧭 How I build: the rules I don't break
 
