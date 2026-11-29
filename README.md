@@ -12,7 +12,7 @@ Try it in 30 seconds: `DEMO=1 python3 server.py` → [repo](https://github.com/r
 
 ### 🏗️ What I build (mostly private, for clients)
 
-| | |
+| Area | What it is |
 |---|---|
 | 🏥 **Clinic operating system** | Patient portal, texting, billing sync, reports and AI workers, used every day by a health clinic's staff. Built with HIPAA in mind. |
 | 🤖 **AI agents in production** | Bots, nightly jobs and data pipelines that do real work while the team sleeps |
