@@ -1,6 +1,7 @@
-<img src="assets/header.svg" alt="Alejandro Rey. I build secure AI systems for real businesses, and teach people to build them the right way." width="100%">
-
-<img src="assets/stats.svg" alt="5,018 contributions this year. 47 edge functions in production. HIPAA on AWS under a signed BAA. 0 AWS keys stored on the server." width="100%">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/card-dark.svg">
+  <img src="assets/card-light.svg" alt="Alejandro Rey, Rex Frames: builds secure AI systems for real businesses on AWS. 5,018 contributions this year." width="100%">
+</picture>
 
 I run **[Rex Frames](https://rexframes.net)**. I design, secure and ship AI systems that businesses run every day: on AWS, with real data, under real rules. Most of that work is private, so this page shows how I build it.
 
