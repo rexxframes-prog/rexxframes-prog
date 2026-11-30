@@ -40,6 +40,12 @@ The system a health clinic runs on every day: patient portal, records, texting, 
 
 <a href="https://github.com/rexxframes-prog/home-radar"><img src="assets/home-radar.webp" alt="Home Radar: a holographic 3D map of a home with WiFi signal flowing from router to Mac" width="100%"></a>
 
+### 🏗️ Open source: [Trailer Rebuild Model](https://github.com/rexxframes-prog/trailer-rebuild-3d)
+
+**An interactive 3D model of a single-wide mobile home, for learning a gut rebuild.** Turn layers on and off to see the framing, water lines, drains, ducts and wiring, tap any part for its size and price, follow one circuit from the breaker to every outlet, or walk inside at eye height. **[Open the live model](https://rexxframes-prog.github.io/trailer-rebuild-3d/)**
+
+<a href="https://rexxframes-prog.github.io/trailer-rebuild-3d/"><img src="https://raw.githubusercontent.com/rexxframes-prog/trailer-rebuild-3d/main/docs/screenshot.png" alt="3D model of a 14x60 single-wide with framing, water lines, ducts and wiring visible" width="100%"></a>
+
 ### 🧭 How I build: the rules I don't break
 
 1. **Code first, AI second.** If a rule can be written as code, it's code. It's cheaper, testable and right every time. AI is for the parts that need judgment.
