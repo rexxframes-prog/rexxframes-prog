@@ -1,4 +1,4 @@
-# Redraws the spec card every day so its numbers stay live.
+# Redraws the banner every day so its numbers stay live.
 name: card
 on:
   schedule: [{cron: "15 6 * * *"}]
@@ -10,7 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: python3 make_card.py
+      - run: python3 make_banner.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - run: |
