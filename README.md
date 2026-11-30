@@ -88,11 +88,4 @@ Start here: **[Claude From Zero](https://rexframes.net/resources/claude-from-zer
 | 🧠 **AI** | `Claude` · `Claude Code` · `AWS Bedrock` · `MCP servers` · `scheduled agents` |
 | 🔐 **Security** | `HIPAA` · `BAAs` · `least-privilege IAM` · `audit trails` · `SPF / DKIM / DMARC` |
 
-### 🐍 Every green square is a day I shipped
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rexxframes-prog/rexxframes-prog/output/snake-dark.svg">
-  <img alt="A snake eating my GitHub contribution graph" src="https://raw.githubusercontent.com/rexxframes-prog/rexxframes-prog/output/snake.svg">
-</picture>
-
 <sub>📫 [rexframes.net](https://rexframes.net)</sub>
